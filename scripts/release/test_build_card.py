@@ -70,7 +70,7 @@ def test_cargo_version_reads_the_workspace_version(tmp_path) -> None:
 
 
 def test_mismatched_stats_are_refused() -> None:
-    with pytest.raises(SystemExit, match="re-run tokenize_corpus"):
+    with pytest.raises(SystemExit, match="re-run `somali-tokenizer stats`"):
         bc.build_card(manifest(3), stats(4), "somast/x", "t@example.org", "1.0.0")
 
 

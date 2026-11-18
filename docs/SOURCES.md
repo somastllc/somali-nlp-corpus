@@ -85,7 +85,7 @@ notes: [reports/runs/MEASUREMENT.md](../reports/runs/MEASUREMENT.md).
 | **Total** | **18,149,257** | **11,457,425** | **7,913,008** | **826,973,689** | **1,129,084,663** |
 
 Raw, merge, and final counts come from `reports/01_merge_stats.json` and
-`reports/05_near_dedup_stats.json`; words and tokens from `tokenizer/corpus_token_stats.json`.
+`reports/05_near_dedup_stats.json`; words and tokens from `stats/corpus_token_stats.json`.
 Glot500 raw includes the 303,550 rows excluded by license policy. Per-stage drops and timings:
 [runs/2026-10-19.md](runs/2026-10-19.md).
 
@@ -112,7 +112,7 @@ Glot500 raw includes the 303,550 rows excluded by license policy. Per-stage drop
 | **Total** | **18,204,866** | **11,708,895** | **7,981,982** | **832,264,349** | **1,136,027,958** |
 
 Raw, merge, and final counts come from `reports/01_merge_stats.json` and
-`reports/05_near_dedup_stats.json`; words and tokens from `tokenizer/corpus_token_stats.json`
+`reports/05_near_dedup_stats.json`; words and tokens from `stats/corpus_token_stats.json`
 (which skips the 6 empty records).
 
 ### Measured final documents (2026-08-31)

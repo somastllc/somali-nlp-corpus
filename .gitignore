@@ -36,3 +36,7 @@ Thumbs.db
 
 # Release export (Parquet shards, manifest, checksums)
 /release/
+
+# Local leftovers of the former tokenizer/ directory (now in Somali-Tokenizer):
+# training text, eval split, logs, virtualenv. Never tracked.
+/tokenizer/

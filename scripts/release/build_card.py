@@ -2,8 +2,9 @@
 """Write the dataset card (README.md) and ATTRIBUTION.md for a release export.
 
 All counts come from ``manifest.json`` (written by export_release.py) and from
-``tokenizer/corpus_token_stats.json`` (words and tokens per source), so the documents
-cannot disagree with the data they describe.
+``stats/corpus_token_stats.json`` (words and tokens per source, written by
+``somali-tokenizer stats`` from the Somali-Tokenizer repository), so the documents cannot
+disagree with the data they describe.
 """
 
 from __future__ import annotations
@@ -14,7 +15,7 @@ import re
 from pathlib import Path
 
 DEFAULT_RELEASE = Path("release")
-DEFAULT_TOKEN_STATS = Path("tokenizer/corpus_token_stats.json")
+DEFAULT_TOKEN_STATS = Path("stats/corpus_token_stats.json")
 DEFAULT_REPO_ID = "somast/somali-nlp-corpus"
 DEFAULT_CARGO_TOML = Path("Cargo.toml")
 
@@ -162,7 +163,7 @@ def check_consistent(manifest: dict, stats: dict) -> None:
     if exported != measured:
         raise SystemExit(
             f"manifest has {exported:,} records but token stats cover {measured:,} documents; "
-            "re-run tokenize_corpus.py on the final file"
+            "re-run `somali-tokenizer stats` on the final file"
         )
 
 

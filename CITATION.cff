@@ -9,6 +9,10 @@ abstract: >-
   license: each record keeps the license of its upstream dataset (see ATTRIBUTION.md in the
   dataset).
 authors:
+  - alias: "omartood"
+    email: "omarjibrilabdulkhadir@gmail.com"
+  - alias: "sharafdin"
+    email: "hello@sharafdin.com"
   - name: "Somast"
 version: 1.0.0
 date-released: 2026-10-19

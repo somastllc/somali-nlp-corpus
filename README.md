@@ -231,10 +231,10 @@ Face Hub:
 
 ```python
 from somali_tokenizer import SomaliTokenizer      # pip install somali-tokenizer
-tokenizer = SomaliTokenizer.from_pretrained("somast/somali-bpe-v2")
+tokenizer = SomaliTokenizer.from_pretrained("somast/somali-tokenizer")
 
 from transformers import AutoTokenizer           # or with transformers
-tokenizer = AutoTokenizer.from_pretrained("somast/somali-bpe-v2")
+tokenizer = AutoTokenizer.from_pretrained("somast/somali-tokenizer")
 ```
 
 To regenerate the corpus token statistics for a new build, from a Somali-Tokenizer

@@ -12,7 +12,8 @@ Format based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   It is now a Rust library, CLI, and Python package (`pip install somali-tokenizer`); the
   Python scripts that were here live on there under `python-reference/`. The v2 artifact
   is unchanged and remains on the Hugging Face Hub as
-  [`somast/somali-bpe-v2`](https://huggingface.co/somast/somali-bpe-v2).
+  [`somast/somali-tokenizer`](https://huggingface.co/somast/somali-tokenizer) (renamed from
+  `somast/somali-bpe-v2`, which redirects).
 - `tokenizer/corpus_token_stats.json` moved to `stats/corpus_token_stats.json`, the default
   input of `scripts/release/build_card.py`. Regenerate it with `somali-tokenizer stats`.
 

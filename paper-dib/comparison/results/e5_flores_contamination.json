@@ -1,0 +1,12 @@
+{
+  "somaliweb_v1": {
+    "total": 0,
+    "by_source": {}
+  },
+  "somali_nlp_corpus": {
+    "total": 718,
+    "by_source": {
+      "glot": 718
+    }
+  }
+}

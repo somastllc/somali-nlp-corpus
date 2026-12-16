@@ -1,0 +1,95 @@
+{
+  "their_testset": {
+    "langdetect": {
+      "n": 200,
+      "somali_precision": 0.826,
+      "somali_recall": 0.95,
+      "somali_f1": 0.884,
+      "somali_f1_ci95": [
+        0.8,
+        0.944
+      ],
+      "accuracy": 0.795,
+      "false_somali_by_true_lang": {
+        "en": 5,
+        "sw": 3
+      },
+      "docs_per_sec": 87
+    },
+    "lingua": {
+      "n": 200,
+      "somali_precision": 0.884,
+      "somali_recall": 0.95,
+      "somali_f1": 0.916,
+      "somali_f1_ci95": [
+        0.841,
+        0.972
+      ],
+      "accuracy": 0.885,
+      "false_somali_by_true_lang": {
+        "en": 3,
+        "fr": 1,
+        "sw": 1
+      },
+      "docs_per_sec": 1543
+    }
+  },
+  "flores_plus": {
+    "langdetect": {
+      "n": 46872,
+      "somali_precision": 0.53,
+      "somali_recall": 0.994,
+      "somali_f1": 0.691,
+      "somali_f1_ci95": [
+        0.683,
+        0.699
+      ],
+      "accuracy": 0.705,
+      "false_somali_by_true_lang": {
+        "om": 5892,
+        "sw": 12,
+        "en": 2
+      },
+      "docs_per_sec": 253,
+      "somali_recall_1_7_words": 0.983,
+      "somali_precision_without_oromo": 0.998,
+      "somali_f1_without_oromo": 0.996
+    },
+    "lingua": {
+      "n": 46872,
+      "somali_precision": 0.525,
+      "somali_recall": 0.994,
+      "somali_f1": 0.687,
+      "somali_f1_ci95": [
+        0.679,
+        0.694
+      ],
+      "accuracy": 0.708,
+      "false_somali_by_true_lang": {
+        "om": 5971,
+        "sw": 3,
+        "am": 38,
+        "en": 1
+      },
+      "docs_per_sec": 1344,
+      "somali_recall_1_7_words": 0.982,
+      "somali_precision_without_oromo": 0.994,
+      "somali_f1_without_oromo": 0.994
+    }
+  },
+  "rust_pipeline_lingua": {
+    "their_testset": {
+      "recall": 0.95,
+      "precision": 0.8837209302325582
+    },
+    "flores_plus": {
+      "recall": 0.9937275985663082,
+      "precision": 0.5253019657377438
+    }
+  },
+  "their_paper_reported": {
+    "langdetect": 0.884,
+    "glotlid_v3": 0.829,
+    "fasttext_lid176": 0.14
+  }
+}

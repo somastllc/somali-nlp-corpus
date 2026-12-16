@@ -1,0 +1,96 @@
+{
+  "somaliweb_v1": {
+    "full": {
+      "all:records": 819322,
+      "all:words": 233080460,
+      "all:fffd": 852,
+      "all:email": 64829,
+      "all:url": 18671,
+      "all:phone": 4079,
+      "all:html": 166,
+      "all:boilerplate_doc": 23318,
+      "all:boilerplate_lines": 64230,
+      "all:lines": 8033196,
+      "doc:records": 819322,
+      "doc:words": 233080460,
+      "doc:fffd": 852,
+      "doc:email": 64829,
+      "doc:url": 18671,
+      "doc:phone": 4079,
+      "doc:html": 166,
+      "doc:boilerplate_doc": 23318,
+      "doc:boilerplate_lines": 64230,
+      "doc:lines": 8033196,
+      "all:exact_dup": 0,
+      "doc:exact_dup": 0
+    },
+    "ftfy_sample_all": {
+      "n": 99959,
+      "ftfy_fix_text_changed": 11,
+      "ftfy_fix_encoding_changed": 9,
+      "share_fix_text": 0.0001,
+      "share_real_mojibake": 0.0001
+    },
+    "paragraph_lid_doc": {
+      "docs": 9821,
+      "share_chars_non_somali_paragraphs": 0.0082,
+      "share_docs_with_200plus_non_somali_chars": 0.0136
+    }
+  },
+  "somali_nlp_corpus": {
+    "full": {
+      "all:records": 7913008,
+      "all:words": 826973689,
+      "all:fffd": 0,
+      "all:email": 16,
+      "all:url": 1157,
+      "all:phone": 764,
+      "all:html": 3,
+      "all:boilerplate_doc": 103415,
+      "all:boilerplate_lines": 274673,
+      "all:lines": 31066462,
+      "doc:records": 3700654,
+      "doc:words": 762671401,
+      "doc:fffd": 0,
+      "doc:email": 16,
+      "doc:url": 1142,
+      "doc:phone": 750,
+      "doc:html": 3,
+      "doc:boilerplate_doc": 95151,
+      "doc:boilerplate_lines": 266409,
+      "doc:lines": 26853877,
+      "all:exact_dup": 0,
+      "doc:exact_dup": 0
+    },
+    "ftfy_sample_all": {
+      "n": 100033,
+      "ftfy_fix_text_changed": 18252,
+      "ftfy_fix_encoding_changed": 55,
+      "share_fix_text": 0.1825,
+      "share_real_mojibake": 0.0005
+    },
+    "ftfy_sample_doc": {
+      "n": 100296,
+      "ftfy_fix_text_changed": 39003,
+      "ftfy_fix_encoding_changed": 38,
+      "share_fix_text": 0.3889,
+      "share_real_mojibake": 0.0004
+    },
+    "paragraph_lid_doc": {
+      "docs": 10173,
+      "share_chars_non_somali_paragraphs": 0.0343,
+      "share_docs_with_200plus_non_somali_chars": 0.0439
+    }
+  },
+  "hplt2_raw_som_Latn": {
+    "records": 966507,
+    "ftfy_sample": {
+      "n": 99320,
+      "ftfy_fix_text_changed": 56315,
+      "ftfy_fix_encoding_changed": 10,
+      "share_fix_text": 0.567,
+      "share_real_mojibake": 0.0001
+    }
+  },
+  "elapsed_s": 8431
+}

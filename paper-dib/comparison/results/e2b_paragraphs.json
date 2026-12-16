@@ -1,0 +1,242 @@
+{
+ "somaliweb_v1": {
+  "by_source": {
+   "hplt2-so": {
+    "chars": 5813632,
+    "langdetect_non_so": 0.0096,
+    "lingua_non_so": 0.0078,
+    "both_non_so": 0.0073
+   },
+   "ALL": {
+    "chars": 7318445,
+    "langdetect_non_so": 0.008,
+    "lingua_non_so": 0.0066,
+    "both_non_so": 0.0061
+   },
+   "cc100-so": {
+    "chars": 1467621,
+    "langdetect_non_so": 0.0002,
+    "lingua_non_so": 0.0001,
+    "both_non_so": 0.0
+   },
+   "wikipedia-so": {
+    "chars": 37192,
+    "langdetect_non_so": 0.062,
+    "lingua_non_so": 0.0703,
+    "both_non_so": 0.062
+   }
+  },
+  "top_langs_langdetect": [
+   [
+    "en",
+    42950
+   ],
+   [
+    "none",
+    3691
+   ],
+   [
+    "et",
+    2028
+   ],
+   [
+    "de",
+    1748
+   ],
+   [
+    "id",
+    1530
+   ],
+   [
+    "tl",
+    1016
+   ],
+   [
+    "pt",
+    723
+   ],
+   [
+    "af",
+    668
+   ]
+  ],
+  "top_langs_lingua": [
+   [
+    "en",
+    34460
+   ],
+   [
+    "tl",
+    1466
+   ],
+   [
+    "yo",
+    1342
+   ],
+   [
+    "la",
+    1335
+   ],
+   [
+    "sw",
+    1031
+   ],
+   [
+    "fi",
+    916
+   ],
+   [
+    "ms",
+    698
+   ],
+   [
+    "ar",
+    547
+   ]
+  ]
+ },
+ "somali_nlp_corpus": {
+  "by_source": {
+   "cc100": {
+    "chars": 369376,
+    "langdetect_non_so": 0.0,
+    "lingua_non_so": 0.0,
+    "both_non_so": 0.0
+   },
+   "ALL": {
+    "chars": 5507457,
+    "langdetect_non_so": 0.033,
+    "lingua_non_so": 0.0365,
+    "both_non_so": 0.0256
+   },
+   "mc4": {
+    "chars": 1628883,
+    "langdetect_non_so": 0.0662,
+    "lingua_non_so": 0.0838,
+    "both_non_so": 0.0526
+   },
+   "madlad": {
+    "chars": 404504,
+    "langdetect_non_so": 0.0168,
+    "lingua_non_so": 0.0139,
+    "both_non_so": 0.0111
+   },
+   "hplt": {
+    "chars": 1279979,
+    "langdetect_non_so": 0.0219,
+    "lingua_non_so": 0.0187,
+    "both_non_so": 0.0182
+   },
+   "wikipedia": {
+    "chars": 1070,
+    "langdetect_non_so": 0.0,
+    "lingua_non_so": 0.0,
+    "both_non_so": 0.0
+   },
+   "somali-web-corpus": {
+    "chars": 38705,
+    "langdetect_non_so": 0.0,
+    "lingua_non_so": 0.0,
+    "both_non_so": 0.0
+   },
+   "glot": {
+    "chars": 448849,
+    "langdetect_non_so": 0.0129,
+    "lingua_non_so": 0.0206,
+    "both_non_so": 0.0072
+   },
+   "finepdfs": {
+    "chars": 159589,
+    "langdetect_non_so": 0.0232,
+    "lingua_non_so": 0.0149,
+    "both_non_so": 0.0141
+   },
+   "fineweb-2": {
+    "chars": 1103270,
+    "langdetect_non_so": 0.0264,
+    "lingua_non_so": 0.0212,
+    "both_non_so": 0.0198
+   },
+   "somali-dataset": {
+    "chars": 48068,
+    "langdetect_non_so": 0.0048,
+    "lingua_non_so": 0.0047,
+    "both_non_so": 0.0029
+   },
+   "xlsum": {
+    "chars": 25164,
+    "langdetect_non_so": 0.0,
+    "lingua_non_so": 0.0,
+    "both_non_so": 0.0
+   }
+  },
+  "top_langs_langdetect": [
+   [
+    "en",
+    120956
+   ],
+   [
+    "et",
+    11018
+   ],
+   [
+    "fr",
+    6171
+   ],
+   [
+    "id",
+    5413
+   ],
+   [
+    "de",
+    5140
+   ],
+   [
+    "nl",
+    4878
+   ],
+   [
+    "sv",
+    3387
+   ],
+   [
+    "none",
+    2969
+   ]
+  ],
+  "top_langs_lingua": [
+   [
+    "en",
+    87541
+   ],
+   [
+    "yo",
+    33525
+   ],
+   [
+    "lg",
+    12747
+   ],
+   [
+    "fr",
+    11101
+   ],
+   [
+    "fi",
+    7031
+   ],
+   [
+    "tl",
+    5939
+   ],
+   [
+    "et",
+    5901
+   ],
+   [
+    "la",
+    4193
+   ]
+  ]
+ }
+}

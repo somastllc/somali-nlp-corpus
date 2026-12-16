@@ -1,0 +1,45 @@
+{
+  "their_train_words": 221401833,
+  "our_total_words": 826973689,
+  "sample_rate": 0.2677253653229589,
+  "our_sample_words": 221168395,
+  "records_with_flores_sentence": {
+    "theirs_train": 0,
+    "ours_all": 718
+  },
+  "runs": {
+    "somaliweb_v1_16k": {
+      "tokens": 35867,
+      "words": 23322,
+      "fertility": 1.5379,
+      "train_seconds": 2866
+    },
+    "somali_nlp_corpus_16k": {
+      "tokens": 35674,
+      "words": 23322,
+      "fertility": 1.5296,
+      "train_seconds": 1217
+    },
+    "diff_ours_minus_theirs_16k_ci95": [
+      -0.0119,
+      -0.0047
+    ],
+    "somaliweb_v1_48k": {
+      "tokens": 31890,
+      "words": 23322,
+      "fertility": 1.3674,
+      "train_seconds": 803
+    },
+    "somali_nlp_corpus_48k": {
+      "tokens": 31799,
+      "words": 23322,
+      "fertility": 1.3635,
+      "train_seconds": 864
+    },
+    "diff_ours_minus_theirs_48k_ci95": [
+      -0.007,
+      -0.001
+    ]
+  },
+  "elapsed_s": 15603
+}

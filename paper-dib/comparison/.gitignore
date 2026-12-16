@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.log
+REPORT.md
+results/bpe_*.json
+results/their_lid_testset.jsonl
+results/*.local.json

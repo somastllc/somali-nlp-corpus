@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-15T15:54:12.282277+00:00",
+  "eval_path": "paper-dib/comparison/results/their_lid_testset.jsonl",
+  "eval_size": 200,
+  "target": "so",
+  "backends": [
+    {
+      "name": "lingua",
+      "docs_per_sec": 191.16957161575374,
+      "overall_recall": 0.95,
+      "overall_precision": 0.8837209302325582,
+      "by_bucket": [
+        {
+          "bucket": "1-7",
+          "n": 172,
+          "positives": 37,
+          "recall": 0.9459459459459459,
+          "precision": 0.875
+        },
+        {
+          "bucket": "8-15",
+          "n": 28,
+          "positives": 3,
+          "recall": 1.0,
+          "precision": 1.0
+        }
+      ]
+    },
+    {
+      "name": "whatlang",
+      "docs_per_sec": 8909.201869150553,
+      "overall_recall": 0.0,
+      "overall_precision": 0.0,
+      "by_bucket": [
+        {
+          "bucket": "1-7",
+          "n": 172,
+          "positives": 37,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        {
+          "bucket": "8-15",
+          "n": 28,
+          "positives": 3,
+          "recall": 0.0,
+          "precision": 0.0
+        }
+      ]
+    }
+  ],
+  "recommendation": "lingua"
+}

@@ -1,0 +1,10 @@
+{
+  "sample_docs": 99320,
+  "fix_text_changed": 56315,
+  "changed_by_each_fix_alone": {
+    "uncurl_quotes": 56306,
+    "fix_encoding": 10,
+    "normalization": 3
+  },
+  "changed_only_by_uncurl_quotes": 56302
+}

@@ -1,0 +1,24 @@
+{
+  "test_set": "FLORES-200/FLORES+ som_Latn devtest",
+  "sentences": 1012,
+  "somaliweb_v1_16k (released)": {
+    "tokens": 35867,
+    "words": 23322,
+    "fertility": 1.5379
+  },
+  "hplt_raw_16k (their control, released)": {
+    "tokens": 35854,
+    "words": 23322,
+    "fertility": 1.5373
+  },
+  "somali_nlp_corpus_48k (ours, released somali-bpe-v2)": {
+    "tokens": 32072,
+    "words": 23322,
+    "fertility": 1.3752
+  },
+  "gpt4_cl100k_base": {
+    "tokens": 60010,
+    "words": 23322,
+    "fertility": 2.5731
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "settings": {
+    "shingle": "word-3",
+    "k": 64,
+    "bands": 16,
+    "rows": 4,
+    "tau": 0.8,
+    "verify_if_estimate_ge": 0.6
+  },
+  "somaliweb_v1": {
+    "docs": 20000,
+    "words": 5675676,
+    "near_dup_docs_removable_at_0.80": 0,
+    "share_removable": 0.0,
+    "docs_in_near_dup_clusters": 0
+  },
+  "somali_nlp_corpus_documents": {
+    "docs": 17646,
+    "words": 2829827,
+    "near_dup_docs_removable_at_0.80": 0,
+    "share_removable": 0.0,
+    "docs_in_near_dup_clusters": 0
+  },
+  "overlap": {
+    "somaliweb_docs_exactly_in_ours": 126,
+    "somaliweb_docs_exact_or_near_in_ours": 307,
+    "share_somaliweb_docs_in_ours": 0.0154,
+    "share_somaliweb_words_in_ours": 0.0108,
+    "our_docs_with_match_in_somaliweb": 307,
+    "our_document_words_not_in_somaliweb": 2768690,
+    "share_our_document_words_not_in_somaliweb": 0.9784
+  },
+  "candidate_pairs_verified": {
+    "A": 61,
+    "B": 83,
+    "cross": 415
+  },
+  "elapsed_s": 72
+}

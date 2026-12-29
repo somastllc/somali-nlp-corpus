@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "sources": {
+    "original-somali-sft": {
+      "name": "Original Somali-SFT contributions",
+      "url": "https://github.com/somastllc/somali-nlp-corpus",
+      "origin_type": "original",
+      "license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": "Somali-SFT contributors, Somali NLP Corpus (SOMAST)",
+      "attribution_required": true,
+      "redistribution_status": "approved",
+      "notes": "Policy entry for original human-authored contributions. No dataset records are included yet."
+    }
+  }
+}

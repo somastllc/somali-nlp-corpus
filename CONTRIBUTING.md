@@ -9,6 +9,11 @@ right now are **bug reports on downloaders**, **new Somali data sources**, and
 Read [PLAN.md](PLAN.md), [ROADMAP.md](ROADMAP.md), and [docs/SOURCES.md](docs/SOURCES.md).
 Open an issue for anything non-trivial before a large change.
 
+For the independent instruction-tuning dataset subproject, read
+[somali-sft/CONTRIBUTING.md](somali-sft/CONTRIBUTING.md) and
+[somali-sft/README.md](somali-sft/README.md). Somali-SFT uses its own source and license
+registry and does not change the pretraining pipeline.
+
 ## Development setup
 
 Requires Rust 1.75+.

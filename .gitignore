@@ -14,6 +14,8 @@ __pycache__/
 *.egg-info/
 dist/
 .ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
 
 # Logs
 *.log
@@ -36,6 +38,10 @@ Thumbs.db
 
 # Release export (Parquet shards, manifest, checksums)
 /release/
+
+# Somali-SFT local data and generated reports
+/somali-sft/data/
+/somali-sft/reports/
 
 # Local leftovers of the former tokenizer/ directory (now in Somali-Tokenizer):
 # training text, eval split, logs, virtualenv. Never tracked.

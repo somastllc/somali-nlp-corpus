@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/somastllc/somali-nlp-corpus/blob/main/somali-sft/schema/conversation.schema.json",
+  "title": "Somali-SFT multi-turn conversation record",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/sharedRecord"
+    },
+    {
+      "type": "object",
+      "required": ["schema_type", "messages"],
+      "properties": {
+        "schema_type": {
+          "const": "conversation"
+        },
+        "messages": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "common.schema.json#/$defs/message"
+          }
+        }
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

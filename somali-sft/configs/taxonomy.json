@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "categories": [
+    {
+      "slug": "general_instruction_following",
+      "label": "General instruction following",
+      "description": "Open-ended instructions that do not fit a more specific task category.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "question_answering",
+      "label": "Question answering",
+      "description": "Factual, contextual, and general questions answered directly.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "multi_turn_conversation",
+      "label": "Multi-turn conversation",
+      "description": "General multi-turn dialogue not primarily categorized under another task.",
+      "allowed_schema_types": ["conversation"]
+    },
+    {
+      "slug": "educational_explanation",
+      "label": "Educational explanation",
+      "description": "Teaching, definitions, and explanations of concepts at an appropriate level.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "reasoning_problem_solving",
+      "label": "Reasoning and problem solving",
+      "description": "Logical reasoning, structured problem solving, and step-by-step analysis.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "mathematical_questions",
+      "label": "Mathematical questions",
+      "description": "Arithmetic, algebra, word problems, and mathematical explanations.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "summarization",
+      "label": "Summarization",
+      "description": "Summaries and instructions to condense supplied or requested content.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "reading_comprehension",
+      "label": "Reading comprehension",
+      "description": "Questions and answers grounded in a supplied passage.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "somali_to_english_translation",
+      "label": "Somali to English translation",
+      "description": "Translation from Somali into English with documented provenance.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "english_to_somali_translation",
+      "label": "English to Somali translation",
+      "description": "Translation from English into Somali with documented provenance.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "writing_assistance",
+      "label": "Writing assistance",
+      "description": "Drafting, rewriting, editing, and content generation assistance.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "grammar_correction",
+      "label": "Grammar correction",
+      "description": "Correction of Somali orthography, grammar, punctuation, and clarity.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "text_classification",
+      "label": "Text classification",
+      "description": "Labeling, sentiment, topic, intent, and related classification tasks.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "information_extraction",
+      "label": "Information extraction",
+      "description": "Entity extraction, named entity recognition, and structured extraction.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "programming_technical_explanation",
+      "label": "Programming and technical explanation",
+      "description": "Programming concepts, code-related explanations, and technical topics.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    },
+    {
+      "slug": "responsible_ai_safety",
+      "label": "Responsible AI and safety",
+      "description": "Safety guidance, refusals, and responsible AI conversations.",
+      "allowed_schema_types": ["instruction_response", "conversation"]
+    }
+  ]
+}

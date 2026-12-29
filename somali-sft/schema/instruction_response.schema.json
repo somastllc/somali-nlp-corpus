@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/somastllc/somali-nlp-corpus/blob/main/somali-sft/schema/instruction_response.schema.json",
+  "title": "Somali-SFT instruction-response record",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json#/$defs/sharedRecord"
+    },
+    {
+      "type": "object",
+      "required": ["schema_type", "instruction", "input", "output"],
+      "properties": {
+        "schema_type": {
+          "const": "instruction_response"
+        },
+        "instruction": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input": {
+          "type": "string"
+        },
+        "output": {
+          "type": "string",
+          "minLength": 1
+        },
+        "system": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  ],
+  "unevaluatedProperties": false
+}

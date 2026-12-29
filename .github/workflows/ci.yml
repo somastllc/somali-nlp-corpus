@@ -34,3 +34,30 @@ jobs:
 
       - name: Test
         run: cargo test --workspace --locked
+
+  somali-sft:
+    name: somali-sft (lint, test)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: somali-sft
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: somali-sft/pyproject.toml
+
+      - name: Install
+        run: python -m pip install -e ".[dev]"
+
+      - name: Lint
+        run: ruff check .
+
+      - name: Format check
+        run: ruff format --check .
+
+      - name: Test
+        run: pytest

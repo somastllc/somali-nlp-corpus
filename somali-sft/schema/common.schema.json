@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/somastllc/somali-nlp-corpus/blob/main/somali-sft/schema/common.schema.json",
+  "title": "Somali-SFT shared record definitions",
+  "$defs": {
+    "recordId": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 96,
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]*$"
+    },
+    "bcp47": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]{2,8})*$"
+    },
+    "labelSource": {
+      "enum": ["authored", "source_metadata", "human_review", "unknown"]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["origin", "source_id", "collected_at"],
+      "properties": {
+        "origin": {
+          "enum": ["original", "third_party", "translated", "synthetic"]
+        },
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "source_record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "contributor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "translation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_language",
+        "target_language",
+        "method",
+        "source_license",
+        "derivative_license",
+        "post_edited"
+      ],
+      "properties": {
+        "source_language": {
+          "$ref": "#/$defs/bcp47"
+        },
+        "target_language": {
+          "$ref": "#/$defs/bcp47"
+        },
+        "method": {
+          "enum": ["human", "machine", "human_post_edited_machine"]
+        },
+        "tool_or_model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "derivative_license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "post_edited": {
+          "type": "boolean"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": {
+          "enum": ["unverified", "automated_checked", "human_reviewed"]
+        },
+        "review_scope": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "linguistic",
+              "factual",
+              "response_quality",
+              "translation_quality",
+              "safety"
+            ]
+          }
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "notes": {
+          "type": "string"
+        }
+      },
+      "if": {
+        "properties": {
+          "status": {
+            "const": "human_reviewed"
+          }
+        },
+        "required": ["status"]
+      },
+      "then": {
+        "required": ["review_scope", "reviewed_at"]
+      }
+    },
+    "message": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["role", "content"],
+      "properties": {
+        "role": {
+          "enum": ["system", "user", "assistant"]
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "sharedRecord": {
+      "type": "object",
+      "required": [
+        "schema_version",
+        "schema_type",
+        "id",
+        "task_category",
+        "languages",
+        "dialect",
+        "dialect_source",
+        "register",
+        "register_source",
+        "provenance",
+        "authoring_method",
+        "license",
+        "verification"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "integer",
+          "const": 1
+        },
+        "schema_type": {
+          "enum": ["instruction_response", "conversation"]
+        },
+        "id": {
+          "$ref": "#/$defs/recordId"
+        },
+        "task_category": {
+          "enum": [
+            "general_instruction_following",
+            "question_answering",
+            "multi_turn_conversation",
+            "educational_explanation",
+            "reasoning_problem_solving",
+            "mathematical_questions",
+            "summarization",
+            "reading_comprehension",
+            "somali_to_english_translation",
+            "english_to_somali_translation",
+            "writing_assistance",
+            "grammar_correction",
+            "text_classification",
+            "information_extraction",
+            "programming_technical_explanation",
+            "responsible_ai_safety"
+          ]
+        },
+        "languages": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/bcp47"
+          }
+        },
+        "dialect": {
+          "enum": ["maxaa_tiri", "maay", "unknown"]
+        },
+        "dialect_source": {
+          "$ref": "#/$defs/labelSource"
+        },
+        "register": {
+          "enum": ["standard", "colloquial", "mixed", "unknown"]
+        },
+        "register_source": {
+          "$ref": "#/$defs/labelSource"
+        },
+        "provenance": {
+          "$ref": "#/$defs/provenance"
+        },
+        "authoring_method": {
+          "enum": [
+            "human_authored",
+            "curated_existing",
+            "human_translated",
+            "machine_translated",
+            "synthetic_generated",
+            "unknown"
+          ]
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "translation": {
+          "$ref": "#/$defs/translation"
+        },
+        "verification": {
+          "$ref": "#/$defs/verification"
+        },
+        "tags": {
+          "type": "array",
+          "maxItems": 20,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "meta": {
+          "type": "object"
+        }
+      }
+    }
+  }
+}

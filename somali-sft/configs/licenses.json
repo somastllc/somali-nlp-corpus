@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "licenses": {
+    "CC-BY-4.0": {
+      "name": "Creative Commons Attribution 4.0 International",
+      "url": "https://creativecommons.org/licenses/by/4.0/",
+      "tier": "open",
+      "requires_attribution": true
+    },
+    "CC-BY-SA-4.0": {
+      "name": "Creative Commons Attribution-ShareAlike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "tier": "open",
+      "requires_attribution": true
+    },
+    "CC0-1.0": {
+      "name": "Creative Commons CC0 1.0 Universal",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "tier": "open",
+      "requires_attribution": false
+    },
+    "MIT": {
+      "name": "MIT License",
+      "url": "https://opensource.org/license/mit",
+      "tier": "open",
+      "requires_attribution": true
+    },
+    "Apache-2.0": {
+      "name": "Apache License 2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "tier": "open",
+      "requires_attribution": true
+    },
+    "ODC-BY": {
+      "name": "Open Data Commons Attribution License",
+      "url": "https://opendatacommons.org/licenses/by/1-0/",
+      "tier": "open",
+      "requires_attribution": true
+    },
+    "CC-BY-NC-SA-4.0": {
+      "name": "Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "tier": "non_commercial",
+      "requires_attribution": true
+    },
+    "CC-BY-NC-SA-3.0": {
+      "name": "Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported",
+      "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "tier": "non_commercial",
+      "requires_attribution": true
+    },
+    "NCGL-UK-2.0": {
+      "name": "Non-Commercial Government Licence for public sector information",
+      "url": "https://www.nationalarchives.gov.uk/doc/non-commercial-government-licence/version/2/",
+      "tier": "non_commercial",
+      "requires_attribution": true
+    }
+  }
+}

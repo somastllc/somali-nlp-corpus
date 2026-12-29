@@ -32,6 +32,19 @@ Public-dataset ingestion, the processing pipeline, and release packaging are com
 Targeted web collection is next. See [ROADMAP.md](ROADMAP.md) for milestones and
 [CHANGELOG.md](CHANGELOG.md) for project history.
 
+## Somali-SFT
+
+The repository also contains an independent instruction-tuning dataset subproject under
+[`somali-sft/`](somali-sft/README.md): the **Somali Supervised Fine-Tuning &
+Instruction-Tuning Dataset**. It is separate from the pretraining corpus, with its own
+schemas, taxonomy, source/license registry, validation, deduplication, splitting, and
+JSONL/Parquet export tooling.
+
+Somali-SFT records are structured instruction-response and conversation examples and are
+not mixed into the plain-text corpus or release pipeline. No pilot data has been collected
+yet; see [`somali-sft/docs/PILOT_PLAN.md`](somali-sft/docs/PILOT_PLAN.md) and
+[`somali-sft/CONTRIBUTING.md`](somali-sft/CONTRIBUTING.md).
+
 ## What is included
 
 - Downloaders for HPLT, CC100, mC4, OPUS, MADLAD, MT560, Wikipedia, XL-Sum, NLLB,

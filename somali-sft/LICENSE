@@ -1,0 +1,15 @@
+Data License Notice — Not a Software License
+
+Original human-authored dataset contributions submitted to Somali-SFT are proposed
+under the Creative Commons Attribution 4.0 International license (CC-BY-4.0):
+
+https://creativecommons.org/licenses/by/4.0/
+
+This notice applies only to original dataset contributions and does not override the
+licenses or attribution requirements of third-party records. Third-party records retain
+their original licenses. See configs/sources.json, configs/licenses.json, and the
+provenance metadata on each record.
+
+This file does not grant a license for the software code in this directory. The existing
+Somali NLP Corpus repository has no root software license; code licensing requires a
+separate maintainer decision.

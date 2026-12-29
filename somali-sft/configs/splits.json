@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "ratios": {
+    "train": 0.9,
+    "validation": 0.05,
+    "test": 0.05
+  },
+  "dedup": {
+    "shingle_k": 3,
+    "k_hashes": 64,
+    "bands": 16,
+    "rows": 4,
+    "jaccard_threshold": 0.8,
+    "seed": 0
+  }
+}
